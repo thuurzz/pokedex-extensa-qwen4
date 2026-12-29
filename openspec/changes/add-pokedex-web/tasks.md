@@ -25,8 +25,8 @@
 
 ## 4. Integração e polimento
 
-- [ ] 4.1 Executar suíte completa (`npm test` e `npm run lint` na raiz cobrindo os dois workspaces) e verificar que tudo passa sem erros
-- [ ] 4.2 Escrever `README.md` na raiz com instruções de execução de cada app (instalação, dev da api na 3001, dev da web na 3000, variável `API_BASE_URL`) e verificar que os comandos documentados batem com os scripts do `package.json`
+- [x] 4.1 Executar suíte completa (`npm test` e `npm run lint` na raiz cobrindo os dois workspaces) e verificar que tudo passa sem erros
+- [x] 4.2 Escrever `README.md` na raiz com instruções de execução de cada app (instalação, dev da api na 3001, dev da web na 3000, variável `API_BASE_URL`) e verificar que os comandos documentados batem com os scripts do `package.json`
 
 ## Workflow follow-up
 
