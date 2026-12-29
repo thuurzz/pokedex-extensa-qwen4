@@ -7,9 +7,9 @@
     { "slot": 1, "type": { "name": "electric", "url": "https://pokeapi.co/api/v2/type/13/" } }
   ],
   "stats": [
-    { "base": 35, "stat": { "name": "hp", "url": "https://pokeapi.co/api/v2/stat/1/" } },
-    { "base": 55, "stat": { "name": "attack", "url": "https://pokeapi.co/api/v2/stat/2/" } },
-    { "base": 90, "stat": { "name": "speed", "url": "https://pokeapi.co/api/v2/stat/8/" } }
+    { "base_stat": 35, "effort": 0, "stat": { "name": "hp", "url": "https://pokeapi.co/api/v2/stat/1/" } },
+    { "base_stat": 55, "effort": 0, "stat": { "name": "attack", "url": "https://pokeapi.co/api/v2/stat/2/" } },
+    { "base_stat": 90, "effort": 1, "stat": { "name": "speed", "url": "https://pokeapi.co/api/v2/stat/8/" } }
   ],
   "abilities": [
     {

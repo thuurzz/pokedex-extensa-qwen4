@@ -16,7 +16,8 @@ export interface PokeApiTypeSlot {
 }
 
 export interface PokeApiStatEntry {
-  base: number;
+  base_stat: number;
+  effort: number;
   stat: PokeApiNamedResource;
 }
 
