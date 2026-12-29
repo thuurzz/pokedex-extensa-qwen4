@@ -16,12 +16,12 @@
 
 ## 3. Frontend Next.js (apps/web)
 
-- [ ] 3.1 Scaffold do app Next.js (App Router, TypeScript estrito) em `apps/web`; verificar com `npm run build -w apps/web` compilando sem erros
-- [ ] 3.2 Criar módulo de cliente HTTP que consome apenas `apps/api` via `API_BASE_URL` (default `http://localhost:3001`), sem nenhuma chamada direta à PokeAPI; verificar com typecheck/build do app
-- [ ] 3.3 Implementar página de lista paginada (Server Component lendo `page` de searchParams, controles anterior/próxima via `Link`, exibindo id, nome e sprite); verificar com `npm run build -w apps/web`
-- [ ] 3.4 Implementar busca por nome (form GET com `q`, resultados com id/nome/sprite e mensagem de lista vazia); verificar com `npm run build -w apps/web`
-- [ ] 3.5 Implementar página de detalhe `/pokemon/[idOrName]` exibindo types, stats (nome e base), abilities, sprite, height e weight, com estado "não encontrado" para 404; verificar com `npm run build -w apps/web`
-- [ ] 3.6 Adicionar `loading.tsx` e `error.tsx` nas rotas de lista e detalhe (estados de loading e erro com retry); verificar com `npm run build -w apps/web`
+- [x] 3.1 Scaffold do app Next.js (App Router, TypeScript estrito) em `apps/web`; verificar com `npm run build -w apps/web` compilando sem erros
+- [x] 3.2 Criar módulo de cliente HTTP que consome apenas `apps/api` via `API_BASE_URL` (default `http://localhost:3001`), sem nenhuma chamada direta à PokeAPI; verificar com typecheck/build do app
+- [x] 3.3 Implementar página de lista paginada (Server Component lendo `page` de searchParams, controles anterior/próxima via `Link`, exibindo id, nome e sprite); verificar com `npm run build -w apps/web`
+- [x] 3.4 Implementar busca por nome (form GET com `q`, resultados com id/nome/sprite e mensagem de lista vazia); verificar com `npm run build -w apps/web`
+- [x] 3.5 Implementar página de detalhe `/pokemon/[idOrName]` exibindo types, stats (nome e base), abilities, sprite, height e weight, com estado "não encontrado" para 404; verificar com `npm run build -w apps/web`
+- [x] 3.6 Adicionar `loading.tsx` e `error.tsx` nas rotas de lista e detalhe (estados de loading e erro com retry); verificar com `npm run build -w apps/web`
 
 ## 4. Integração e polimento
 
