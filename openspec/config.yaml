@@ -1,0 +1,43 @@
+schema: spec-driven
+
+context: |
+  Pokédex web (PoC gerado pelo Qwen4-35B-A3B via Extensa): listar, buscar e ver detalhes de Pokémon, consumindo a PokeAPI ao vivo.
+
+  ## Stack e layout (monorepo npm workspaces)
+  - apps/api — backend NestJS (TypeScript): proxy HTTP da PokeAPI
+  - apps/web — frontend Next.js (App Router, TypeScript): UI de lista/busca/detalhe
+  - raiz — README com como rodar cada app
+
+  ## Escopo
+  SEM favoritos, SEM autenticação, SEM banco próprio. Apenas: lista paginada, busca por nome, detalhe.
+
+  ## Domínio (entidade Pokémon)
+  id, name, types[], stats[{name, base}], sprite (URL da imagem), height, weight, abilities[].
+  Fonte: https://pokeapi.co/api/v2/ (ao vivo). Endpoints: /pokemon?limit&offset, /pokemon/:idOrName.
+
+  ## Endpoints do backend
+  - GET /pokemon?limit=&offset= -> lista (id, name, sprite)
+  - GET /pokemon/:idOrName -> detalhe (types, stats, abilities, sprite, height, weight)
+  - GET /pokemon/search?q= -> busca por nome (case-insensitive)
+  O backend só faz proxy da PokeAPI; não persiste nada.
+
+  ## Fases (ordem de execução)
+  - Fase 1: scaffold do monorepo + backend NestJS (os 3 endpoints acima)
+  - Fase 2: frontend Next.js (lista com paginação, busca, página de detalhe)
+  - Fase 3: integração frontend<->backend + polimento (estados de loading/erro, README, testes)
+
+  ## Convenções
+  - TypeScript estrito, ESLint + Prettier
+  - O frontend NUNCA chama a PokeAPI direto: apps/web -> apps/api -> PokeAPI
+  - Testes unitários do mapping da PokeAPI com mock (sem rede real)
+  - Nomes de arquivo kebab-case, componentes React PascalCase
+
+rules:
+  proposal:
+    - "Termine o proposal com uma seção Non-goals (o que NÃO está no escopo)"
+
+operations:
+  apply:
+    guidance:
+      - "Escreva apenas código; não suba servidores nem chame a PokeAPI real para verificar"
+      - "Use npm workspaces; um único package-lock na raiz"
