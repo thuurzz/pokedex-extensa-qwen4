@@ -29,7 +29,7 @@ export function mapPokemonDetail(pokemon: PokeApiPokemon): PokemonDetail {
     id: pokemon.id,
     name: pokemon.name,
     types: pokemon.types.map((typeSlot) => typeSlot.type.name),
-    stats: pokemon.stats.map((statEntry) => ({ name: statEntry.stat.name, base: statEntry.base })),
+    stats: pokemon.stats.map((statEntry) => ({ name: statEntry.stat.name, base: statEntry.base_stat })),
     abilities: pokemon.abilities.map((abilitySlot) => abilitySlot.ability.name),
     sprite: pokemon.sprites.front_default ?? buildSpriteUrl(pokemon.id),
     height: pokemon.height,

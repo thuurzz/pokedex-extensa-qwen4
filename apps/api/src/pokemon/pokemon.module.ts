@@ -1,9 +1,9 @@
-import { Module } from @nestjs/common;
-import { HttpModule } from @nestjs/axios;
-import { PokemonController } from ./pokemon.controller;
-import { PokemonService } from ./pokemon.service;
+import { Module } from '@nestjs/common';
+import { HttpModule } from '@nestjs/axios';
+import { PokemonController } from './pokemon.controller';
+import { PokemonService } from './pokemon.service';
 
-const POKEAPI_BASE_URL = https://pokeapi.co/api/v2;
+const POKEAPI_BASE_URL = 'https://pokeapi.co/api/v2';
 const POKEAPI_TIMEOUT_MS = 10_000;
 
 @Module({
